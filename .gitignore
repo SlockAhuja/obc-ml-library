@@ -43,6 +43,7 @@ Desktop.ini
 # Temporary LaTeX / PDF intermediate files
 *.aux
 *.log
+!reports/verification/*.log
 *.toc
 *.lof
 *.lot
