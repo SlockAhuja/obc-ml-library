@@ -1,0 +1,6 @@
+# Offline training, transpilation, and host-side verification dependencies.
+# NOTE: None of these dependencies are required or permitted in the embedded C inference runtime.
+numpy>=1.26.0
+scikit-learn>=1.5.0
+pytest>=8.0.0
+

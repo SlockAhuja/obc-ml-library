@@ -1,0 +1,27 @@
+﻿{
+  "environment": {
+    "python_version": "3.12.10",
+    "machine": "AMD64",
+    "os": "Windows 11"
+  },
+  "model": {
+    "num_features": 6,
+    "num_classes": 4,
+    "num_nodes": 7,
+    "max_depth": 3
+  },
+  "storage_bytes": {
+    "obcml_binary": 160,
+    "obcml_header": 32,
+    "obcml_dt_subheader": 16,
+    "obcml_node_table": 112,
+    "sklearn_pickle_bytes": 1814,
+    "compression_ratio_vs_pickle": 11.34
+  },
+  "runtime_memory_estimate_bytes": {
+    "node_table_bytes": 112,
+    "handle_struct_32bit_target": 24,
+    "handle_struct_64bit_host": 32,
+    "dynamic_heap_allocated": 0
+  }
+}

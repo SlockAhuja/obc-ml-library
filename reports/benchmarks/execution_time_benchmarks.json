@@ -1,0 +1,101 @@
+﻿[
+  {
+    "algorithm": "decision_tree",
+    "format_version": 1,
+    "binary_bytes": 1056,
+    "runtime_bytes": 1040,
+    "min_ns": 55.36,
+    "median_ns": 55.55,
+    "max_ns": 58.13,
+    "validation": {
+      "python_reference_checked": true,
+      "c_runtime_checked": false,
+      "python_reference_passed": true,
+      "details": {
+        "total_samples": 293,
+        "test_samples": 200,
+        "boundary_probes": 93,
+        "mismatches": 0,
+        "agreement": 1.0,
+        "num_nodes": 63,
+        "max_depth": 5,
+        "binary_bytes": 1056
+      }
+    }
+  },
+  {
+    "algorithm": "linear_regression",
+    "format_version": 2,
+    "binary_bytes": 60,
+    "runtime_bytes": 40,
+    "min_ns": 58.62,
+    "median_ns": 60.86,
+    "max_ns": 66.33,
+    "validation": {
+      "python_reference_checked": false,
+      "c_runtime_checked": true,
+      "max_rel_error": 3.5168256835582667e-06,
+      "c_runtime_passed": true
+    }
+  },
+  {
+    "algorithm": "logistic_regression",
+    "format_version": 2,
+    "binary_bytes": 144,
+    "runtime_bytes": 136,
+    "min_ns": 92.17,
+    "median_ns": 94.07,
+    "max_ns": 96.22,
+    "validation": {
+      "python_reference_checked": false,
+      "c_runtime_checked": true,
+      "c_vs_python_agreement": 1.0,
+      "c_runtime_passed": true
+    }
+  },
+  {
+    "algorithm": "linear_svm",
+    "format_version": 2,
+    "binary_bytes": 144,
+    "runtime_bytes": 136,
+    "min_ns": 93.51,
+    "median_ns": 93.8,
+    "max_ns": 106.21,
+    "validation": {
+      "python_reference_checked": false,
+      "c_runtime_checked": true,
+      "c_vs_python_agreement": 1.0,
+      "c_runtime_passed": true
+    }
+  },
+  {
+    "algorithm": "naive_bayes",
+    "format_version": 2,
+    "binary_bytes": 240,
+    "runtime_bytes": 240,
+    "min_ns": 92.57,
+    "median_ns": 96.21,
+    "max_ns": 123.44,
+    "validation": {
+      "python_reference_checked": false,
+      "c_runtime_checked": true,
+      "c_vs_python_agreement": 1.0,
+      "c_runtime_passed": true
+    }
+  },
+  {
+    "algorithm": "neural_network",
+    "format_version": 2,
+    "binary_bytes": 1224,
+    "runtime_bytes": 1256,
+    "min_ns": 466.66,
+    "median_ns": 540.84,
+    "max_ns": 581.03,
+    "validation": {
+      "python_reference_checked": false,
+      "c_runtime_checked": true,
+      "c_vs_python_agreement": 1.0,
+      "c_runtime_passed": true
+    }
+  }
+]

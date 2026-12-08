@@ -1,0 +1,83 @@
+{
+  "format": "OBCML-v1",
+  "algorithm": "decision_tree",
+  "num_features": 6,
+  "num_classes": 4,
+  "num_nodes": 7,
+  "max_depth": 3,
+  "root_index": 0,
+  "binary_size_bytes": 160,
+  "payload_crc32": "0x4E57CAF7",
+  "feature_names": [
+    "bus_voltage_v",
+    "panel_current_a",
+    "obc_temp_c",
+    "gyro_rate_dps",
+    "star_tracker_err_arcsec",
+    "wheel_speed_rpm"
+  ],
+  "class_names": [
+    "NOMINAL",
+    "THERMAL_WARNING",
+    "POWER_FAULT",
+    "ATTITUDE_ANOMALY"
+  ],
+  "nodes": [
+    {
+      "node_id": 0,
+      "threshold": 9.12363052368164,
+      "left_child": 1,
+      "right_child": 6,
+      "feature_index": 4,
+      "class_label": -1
+    },
+    {
+      "node_id": 1,
+      "threshold": 26.216156005859375,
+      "left_child": 2,
+      "right_child": 3,
+      "feature_index": 0,
+      "class_label": -1
+    },
+    {
+      "node_id": 2,
+      "threshold": 0.0,
+      "left_child": -1,
+      "right_child": -1,
+      "feature_index": -1,
+      "class_label": 2
+    },
+    {
+      "node_id": 3,
+      "threshold": 48.92220687866211,
+      "left_child": 4,
+      "right_child": 5,
+      "feature_index": 2,
+      "class_label": -1
+    },
+    {
+      "node_id": 4,
+      "threshold": 0.0,
+      "left_child": -1,
+      "right_child": -1,
+      "feature_index": -1,
+      "class_label": 0
+    },
+    {
+      "node_id": 5,
+      "threshold": 0.0,
+      "left_child": -1,
+      "right_child": -1,
+      "feature_index": -1,
+      "class_label": 1
+    },
+    {
+      "node_id": 6,
+      "threshold": 0.0,
+      "left_child": -1,
+      "right_child": -1,
+      "feature_index": -1,
+      "class_label": 3
+    }
+  ]
+}

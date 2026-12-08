@@ -1,0 +1,32 @@
+{
+  "experiment_name": "stage_d_mr_cascade_reference",
+  "seeds": [42, 101, 2026],
+  "splits": {
+    "train_frac": 0.50,
+    "cal_frac": 0.25,
+    "test_frac": 0.25
+  },
+  "calibration": {
+    "fwer_delta": 0.05,
+    "alpha_nominal": 0.01,
+    "alpha_fault": 0.02,
+    "disable_critical_fault_exit": true,
+    "grid_size": 20,
+    "float32_margin_eps": 1e-5
+  },
+  "ood": {
+    "calibration_quantile": 0.99,
+    "pca_components": 3,
+    "phys_quantile_margin": 0.0
+  },
+  "stage2_mlp": {
+    "hidden_layer_sizes": [32, 16],
+    "activation": "relu",
+    "max_iter": 400,
+    "early_stopping": false
+  },
+  "symmetric_early_exit": {
+    "prob_threshold": 0.90
+  }
+}
+
